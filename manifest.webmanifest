@@ -1,0 +1,21 @@
+{
+  "name": "MW4 Wiki 中文攻略",
+  "short_name": "MW4 Wiki",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0c100d",
+  "theme_color": "#101510",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

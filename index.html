@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101510">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="MW4 Wiki">
+  <meta name="description" content="个人版 Call of Duty 中文攻略与进度追踪工具">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+  <title>MW4 Wiki</title>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark">MW</span><div><b>MW4 WIKI</b><small>TACTICAL KNOWLEDGE BASE</small></div></div>
+    <button class="icon-btn" id="installBtn" aria-label="安装应用" title="添加到主屏幕">＋</button>
+  </header>
+
+  <main id="app">
+    <section class="hero">
+      <div class="eyebrow">PERSONAL COMPANION · V1.0</div>
+      <h1>战场情报<br><em>一站式掌握</em></h1>
+      <p>多人对战 · DMZ · 武器 · 迷彩 · 任务</p>
+      <div class="hero-stats">
+        <div><strong id="trackedCount">0</strong><span>已追踪项目</span></div>
+        <div><strong id="doneCount">0</strong><span>已完成</span></div>
+        <div><strong>V1</strong><span>资料版本</span></div>
+      </div>
+    </section>
+
+    <section class="search-wrap">
+      <span>⌕</span><input id="searchInput" type="search" placeholder="搜索武器、迷彩、任务、地图…" autocomplete="off">
+      <button id="clearSearch" aria-label="清除搜索">×</button>
+    </section>
+
+    <nav class="tabs" aria-label="主导航">
+      <button class="tab active" data-tab="home">总览</button>
+      <button class="tab" data-tab="weapons">武器</button>
+      <button class="tab" data-tab="camo">迷彩</button>
+      <button class="tab" data-tab="dmz">DMZ</button>
+      <button class="tab" data-tab="library">资料库</button>
+    </nav>
+
+    <section id="view"></section>
+  </main>
+
+  <footer><span>MW4 WIKI</span><span>个人原型 · 数据需核实</span></footer>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
